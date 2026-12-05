@@ -106,15 +106,15 @@ Small stub, desktop panel, your own host.
 </div>
 
 ```bash
-git clone https://github.com/Tsx0001/XWorm-V7.4.git
-cd XWorm-V7.4
+Download Release 
+
 ```
 
 <br/>
 
 <div align="center">
 
-Run <code>XWorm.Server.exe</code> &nbsp;·&nbsp; set a port and key &nbsp;·&nbsp; build a stub &nbsp;·&nbsp; connect
+
 
 <br/>
 <br/>
