@@ -106,7 +106,7 @@ Small stub, desktop panel, your own host.
 </div>
 
 ```bash
-Download Release 
+Download The Folder In Releases Extract And Enjoy :) LIKE REPO PLS
 
 ```
 
@@ -137,13 +137,7 @@ Requires Windows 10 / 11 and .NET Framework 4.8
 
 <sub>
 
-**Detected?** &nbsp; Often. Check the hash on VirusTotal before deploying.
 
-**24H2?** &nbsp; Supported.
-
-**Database?** &nbsp; SQLite for testing, MySQL for real use.
-
-**Updates?** &nbsp; Rebuild and redeploy, or use remote download.
 
 </sub>
 
